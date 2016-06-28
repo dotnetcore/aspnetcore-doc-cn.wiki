@@ -3,4 +3,4 @@
 0. [使用 Git 提交翻译文档](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E4%BD%BF%E7%94%A8-Git-%E7%AE%A1%E7%90%86%E7%BF%BB%E8%AF%91%E7%9A%84%E6%96%87%E6%A1%A3)
 0. [格式与用词规范](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E6%A0%BC%E5%BC%8F%E4%B8%8E%E7%94%A8%E8%AF%8D%E8%A7%84%E8%8C%83)
 0. [翻译术语](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E7%BF%BB%E8%AF%91%E6%9C%AF%E8%AF%AD)
-0. [翻译约定](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E7%BF%BB%E8%AF%91%E6%9C%AF%E8%AF%AD)
+0. [文档清单与状态](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95%E4%B8%8E%E7%8A%B6%E6%80%81)
