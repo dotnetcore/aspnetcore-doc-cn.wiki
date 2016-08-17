@@ -5,3 +5,4 @@
 0. [翻译术语](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E7%BF%BB%E8%AF%91%E6%9C%AF%E8%AF%AD)
 0. [文档清单与状态](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95%E4%B8%8E%E7%8A%B6%E6%80%81)
 0. [文档翻译状态](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/文档翻译状态)
+0. [解决 rST :dn: 指令正常显示](https://github.com/dotnetcore/aspnetcore-doc-cn/wiki/%E8%A7%A3%E5%86%B3-rST-:dn:-%E6%8C%87%E4%BB%A4%E6%AD%A3%E5%B8%B8%E6%98%BE%E7%A4%BA)
